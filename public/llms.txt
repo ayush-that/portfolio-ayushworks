@@ -1,8 +1,8 @@
 # AyushWorks · Ayush Singh (shydev)
 
-AyushWorks (ayushworks.com) is the public portfolio of Ayush Singh (shydev), a result-oriented full-stack and AI engineer.
+> Ayush Singh, known online as shydev and on GitHub as ayush-that, is a full-stack and AI engineer based in India. He is open to full-time, freelance, and collaboration work.
 
-He ships production software across TypeScript, Python, Go, Rust, C++, and Next.js. He is available for full-time, freelance, and collaboration work.
+AyushWorks (ayushworks.com) is his public portfolio. He ships production software in TypeScript, Python, Go, Rust, C++, and Next.js: 69+ freelance products shipped, 15+ hackathon wins, and one product sold (Trendscreener).
 
 ## Contact
 
@@ -14,7 +14,23 @@ He ships production software across TypeScript, Python, Go, Rust, C++, and Next.
 
 ## Pages
 
+- Hire: https://ayushworks.com/hire
 - About: https://ayushworks.com/about
 - Projects: https://ayushworks.com/projects
 - Blog: https://ayushworks.com/blog
 - Contact: https://ayushworks.com/contact
+- Resume (PDF): https://ayushworks.com/resume.pdf
+
+## Projects
+
+- [CodeJeet](https://codejeet.com/): system design and DSA platform with company-wise LeetCode questions
+- [Sub-Agents Directory](https://www.sub-agents.directory/): Claude Code sub-agent prompts and MCP servers
+- [Reels Farmer](https://github.com/ayush-that/jiang-clips): pipeline that turns long videos into captioned vertical clips
+- [Trendscreener](https://trendscreener.ai/): social media trend tracker (sold)
+
+## Guides
+
+- [Self-host PostgreSQL and migrate from Neon](https://ayushworks.com/blog/stop-using-managed-database-services-or-remain-noob-forever)
+- [Deploy a Flask app on a $2.5 VPS](https://ayushworks.com/blog/2-5-vps)
+- [Run Claude Code with the z.ai GLM coding plan](https://ayushworks.com/blog/get-unlimited-claude-code-for-3)
+- [Kubernetes vs Docker](https://ayushworks.com/blog/kubernetes-vs-docker-a-beginners-guide)

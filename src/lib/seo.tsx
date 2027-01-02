@@ -130,7 +130,7 @@ export const renderSchemaTags = () => (
           "@type": "Person",
           "@id": `${SITE_URL}/#person`,
           name: config.authorName,
-          alternateName: ["shydev", config.brandName],
+          alternateName: ["shydev", "ayush-that", "Ayush Kumar Singh"],
           description: config.appDescription,
           url: `${SITE_URL}/`,
           image: `${config.cdnUrl}/site/logo.png`,

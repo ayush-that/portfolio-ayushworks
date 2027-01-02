@@ -26,7 +26,7 @@ const ProjectItem: React.FC<ProjectItemProps> = ({
       <div className="grid gap-4 rounded-md">
         <div className="relative aspect-video">
           <Image
-            alt={`${title} not found`}
+            alt={`${title} screenshot`}
             fill
             priority={eager}
             loading={eager ? undefined : "lazy"}

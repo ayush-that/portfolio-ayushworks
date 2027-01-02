@@ -13,6 +13,10 @@ const Footer = () => {
           </li>
           <span> / </span>
           <li role="listitem">
+            <CustomLink href="/hire">HIRE ME</CustomLink>
+          </li>
+          <span> / </span>
+          <li role="listitem">
             <CustomLink href="/contact">CONTACT</CustomLink>
           </li>
           <span> / </span>
