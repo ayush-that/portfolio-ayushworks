@@ -2,6 +2,7 @@
 
 import { PostList } from "~/components/post";
 import SearchInput from "~/components/search-input";
+import { typo } from "~/components/ui/typograpghy";
 import { useMemo, useState } from "react";
 import type { PostSummary } from "~/lib/utils";
 
@@ -19,9 +20,9 @@ export default function BlogPageClient({ posts }: BlogPageClientProps) {
   }, [posts, search]);
 
   return (
-    <div className="!mt-8">
-      <div className="flex flex-col flex-wrap justify-between gap-4 sm:flex-row sm:items-center">
-        <h1 className="text-left text-xl font-semibold tracking-tight">All Publications</h1>
+    <div className="mt-8!">
+      <div className="flex flex-col flex-wrap justify-between gap-4 sm:flex-row sm:items-start">
+        <h1 className={typo({ variant: "h1" })}>All Publications</h1>
         <SearchInput placeholder="Search posts..." onSearch={setSearch} />
       </div>
 

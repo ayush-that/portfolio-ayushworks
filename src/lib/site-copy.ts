@@ -4,14 +4,21 @@ import config from "~/config";
 // HTML pages and the text/markdown representations render from these strings.
 export type TrustPage = { title: string; description: string; paragraphs: string[] };
 
+export const bioParagraphs = [
+  "Result-oriented Engineer who ships fast. I turn ideas into polished products and obsess over the details that make software feel right.",
+  "I’ve worked on AI, inference, full-stack web and mobile apps at scale with TypeScript, Python, Go, Rust, C++, or whatever gets the job done.",
+  "When I’m not shipping, I’m either exploring niche topics (that normies don’t care about), running, sleeping, or eating (no b*tches).",
+  "Open to Work: Full-Time, Freelance, or Collabs. [Let’s talk.](https://cal.com/shydev)",
+];
+
 export const aboutPage: TrustPage = {
   title: "About",
   description: `Who ${config.authorName} (shydev) is: a result-oriented full-stack and AI engineer.`,
   paragraphs: [
-    `I'm ${config.authorName}, known online as shydev. I'm a result-oriented full-stack engineer who ships fast: I turn ambiguous ideas into polished, working software and obsess over the details that make products feel right.`,
-    "I work across AI (inference, agent systems, scraping and content pipelines), full-stack web and mobile apps at scale. My daily tools are TypeScript, Python, Go, Rust, C++, and Next.js, with Cloudflare Workers, self-hosted VPS boxes, and PostgreSQL underneath. I'm comfortable in every layer of the stack, from infrastructure to interface design.",
-    "The track record: 69+ freelance products shipped to production, 15+ hackathon wins, one product sold (Trendscreener.ai), two startup internships, and two failed startups of my own that taught me more than any job could. I also write about engineering, AI, and self-hosting on this site's blog, and I've built an audience of 42K+ followers across social platforms.",
-    "I'm currently open to full-time roles, freelance contracts, and collaborations. If you want an engineer who takes a product from zero to launched without hand-holding, get in touch via the contact page.",
+    `I'm ${config.authorName}, known online as shydev, a full-stack and AI engineer in ${config.location.country}.`,
+    ...bioParagraphs.slice(0, 2),
+    "The track record: 69+ freelance products shipped to production, 15+ hackathon wins, one product sold (Trendscreener.ai), two startup internships, and two failed startups of my own that taught me more than any job could. I also write about engineering, AI, and self-hosting on [this site's blog](/blog), and I've built an audience of 42K+ followers across social platforms.",
+    ...bioParagraphs.slice(2),
   ],
 };
 
@@ -19,10 +26,10 @@ export const contactPage: TrustPage = {
   title: "Contact",
   description: `How to reach ${config.authorName} (shydev) for full-time roles, freelance work, or collaborations.`,
   paragraphs: [
-    `The fastest way to reach me is email: ${config.social.email}. I read everything and reply to real messages, usually within a day. For calls, book a slot directly at cal.com/shydev.`,
-    `I'm on GitHub as ayush-that (${config.social.github}), on Twitter/X as @shydev69 (${config.social.twitter}), on LinkedIn (${config.social.linkedin}), and on YouTube (${config.social.youtube}). For quick questions, a Twitter DM works; for anything involving work, scope, or money, use email so there's a written record.`,
+    `The fastest way to reach me is email: [${config.social.email}](mailto:${config.social.email}). I read everything and reply to real messages, usually within a day. For calls, book a slot directly at [cal.com/shydev](https://cal.com/shydev).`,
+    `I'm on [GitHub](${config.social.github}) as [ayush-that](${config.social.github}), on [Twitter/X](${config.social.twitter}) as [@shydev69](${config.social.twitter}), on [LinkedIn](${config.social.linkedin}), and on [YouTube](${config.social.youtube}). For quick questions, a Twitter DM works; for anything involving work, scope, or money, use email so there's a written record.`,
     "What to include if you're hiring or contracting: what you're building, the timeline, the budget or salary band, and what \"done\" looks like. I work async-first and communicate in writing, so a clear first message gets a clear first reply.",
-    "I'm based in India (IST, UTC+5:30) and regularly work with teams in US and EU timezones. A machine-readable summary of my work lives at ayushworks.com/llms.txt.",
+    "I'm based in India (IST, UTC+5:30) and regularly work with teams in US and EU timezones. A machine-readable summary of my work lives at [llms.txt](/llms.txt).",
   ],
 };
 

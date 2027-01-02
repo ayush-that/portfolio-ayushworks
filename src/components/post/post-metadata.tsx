@@ -1,6 +1,7 @@
 import { Post } from "#site/content";
 import { Calendar, Timer } from "lucide-react";
 import React from "react";
+import { typo } from "~/components/ui/typograpghy";
 import { cn, formatDate } from "~/lib/utils";
 
 interface PostMetaProps {
@@ -20,9 +21,7 @@ const PostMetadata: React.FC<PostMetaProps> = ({
   return (
     <hgroup className={cn("space-y-2 p-0", { "p-0": isDetailPage })}>
       {isDetailPage ? (
-        <h1 className="font-serif text-2xl font-semibold tracking-tight group-hover:text-ring">
-          {title}
-        </h1>
+        <h1 className={cn(typo({ variant: "h1" }), "group-hover:text-ring")}>{title}</h1>
       ) : (
         <Heading className="font-serif text-xl font-medium group-hover:text-ring">{title}</Heading>
       )}

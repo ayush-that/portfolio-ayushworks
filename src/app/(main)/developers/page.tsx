@@ -3,6 +3,7 @@ import { getSEOTags, JsonLd } from "~/lib/seo";
 import { developersPage } from "~/lib/site-copy";
 import { typo } from "~/components/ui/typograpghy";
 import { CustomLink } from "~/components/mdx";
+import { PageCopy, pageGridClass } from "~/components/page-copy";
 
 export const metadata: ReturnType<typeof getSEOTags> = getSEOTags({
   title: `${config.brandName} developer resources · ${config.authorName}`,
@@ -39,23 +40,23 @@ const DevelopersPage = () => (
         about: { "@id": `${SITE_URL}/#person` },
       }}
     />
-    <main id="main-content" className="mt-8! max-w-3xl space-y-4">
-      <h1 className="font-serif text-2xl font-semibold tracking-tight sm:text-3xl">
-        {developersPage.title}
-      </h1>
-      {developersPage.paragraphs.map((paragraph) => (
-        <p key={paragraph.slice(0, 40)} className={typo({ variant: "paragraph", font: "sans" })}>
-          {paragraph}
-        </p>
-      ))}
-      <h2 className={typo({ variant: "h2" })}>{config.brandName} endpoints</h2>
-      <ul className="list-disc space-y-2 pl-5 text-muted-foreground">
-        {resources.map((resource) => (
-          <li key={resource.href}>
-            <CustomLink href={resource.href}>{resource.label}</CustomLink>
-          </li>
+    <main id="main-content" className={`mt-8! ${pageGridClass}`}>
+      <PageCopy>
+        <h1 className={typo({ variant: "h1" })}>{developersPage.title}</h1>
+        {developersPage.paragraphs.map((paragraph) => (
+          <p key={paragraph.slice(0, 40)} className={typo({ variant: "paragraph", font: "sans" })}>
+            {paragraph}
+          </p>
         ))}
-      </ul>
+        <h2 className={typo({ variant: "h2" })}>{config.brandName} endpoints</h2>
+        <ul className="list-disc space-y-2 pl-5 text-muted-foreground">
+          {resources.map((resource) => (
+            <li key={resource.href}>
+              <CustomLink href={resource.href}>{resource.label}</CustomLink>
+            </li>
+          ))}
+        </ul>
+      </PageCopy>
     </main>
   </>
 );
