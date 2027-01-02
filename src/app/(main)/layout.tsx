@@ -14,6 +14,7 @@ const prefetchRoutes = [
   "/developers",
   "/about",
   "/contact",
+  "/hire",
   ...published.map((post) => `/blog/${post.slugAsParams}`),
 ];
 

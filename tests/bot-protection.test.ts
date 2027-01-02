@@ -12,8 +12,24 @@ describe("robots.txt", () => {
     expect(robots).toContain("Sitemap: https://ayushworks.com/sitemap.xml");
   });
 
-  test("disallows major AI crawlers from the whole site", () => {
-    for (const agent of ["GPTBot", "ClaudeBot", "Bytespider", "CCBot", "Google-Extended"]) {
+  test("leaves AI answer and search agents on the default allow", () => {
+    for (const agent of [
+      "OAI-SearchBot",
+      "ChatGPT-User",
+      "Claude-SearchBot",
+      "Claude-User",
+      "PerplexityBot",
+      "Perplexity-User",
+      "Google-Extended",
+      "DuckAssistBot",
+      "MistralAI-User",
+    ]) {
+      expect(robots).not.toContain(`User-agent: ${agent}\n`);
+    }
+  });
+
+  test("disallows AI training crawlers from the whole site", () => {
+    for (const agent of ["GPTBot", "ClaudeBot", "Bytespider", "CCBot"]) {
       const block = robots.split("\n\n").find((section) => section.includes(`User-agent: ${agent}`));
       expect(block).toBeDefined();
       expect(block).toContain("Disallow: /");

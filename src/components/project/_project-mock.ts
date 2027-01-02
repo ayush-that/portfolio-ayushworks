@@ -41,14 +41,14 @@ const projects = [
   {
     id: createId(),
     Icon: ChainGpt,
-    title: `Codejeet`,
+    title: `CodeJeet`,
     description:
       "System Design and DSA learning platform with 17,000+ company-wise LeetCode questions scraped via Selenium and pSEO blogs. 345K+ monthly search impressions.",
     deployedURL: "https://codejeet.com/",
     cover: codejeetCover,
     stacks: ["Next.js", "TypeScript", "Selenium", "Tailwind CSS"],
     isRepo: true,
-    repoUrl: "https://github.com/shydevcorp/codejeet",
+    repoUrl: "https://github.com/ayush-that/codejeet",
   },
 
   {
@@ -80,7 +80,6 @@ const projects = [
     title: `LVyou Group`,
     description:
       "Landing page for a strategic consulting firm specializing in payments, blockchain, and commodities advisory.",
-    deployedURL: "https://lvyougroup.vercel.app/",
     cover: lvyougroupCover,
     stacks: ["Next.js", "Tailwind CSS", "Framer"],
     isRepo: true,
@@ -117,7 +116,6 @@ const projects = [
     title: `Nykaa Product Advisor`,
     description:
       "Web scraping application enhanced with AI that helps users to find the best product for their skin type and concerns.",
-    deployedURL: "https://nykaa-product-advisor.onrender.com/",
     cover: nykaaCover,
     stacks: ["Python", "Selenium", "Beautiful Soup", "Tailwind CSS", "Flask", "Gemini"],
     isRepo: true,
@@ -134,7 +132,6 @@ const projects = [
     cover: desinftCover,
     isRepo: true,
     repoUrl: "https://github.com/ayush-that/HackOn-Blocks-2024",
-    deployedURL: "https://desinft.vercel.app/",
   },
 
   {
@@ -145,8 +142,7 @@ const projects = [
     description:
       "Dark-themed modern animated agency landing page with integrated content management system.",
     stacks: ["Next.js", "GSAP", "Framer", "Tailwind CSS", "Sanity.io"],
-    isRepo: true,
-    repoUrl: "https://github.com/ayush-that/Cryptonic-Labs",
+    isRepo: false,
     deployedURL: "https://cryptoniclabs.com/",
   },
 
@@ -160,7 +156,6 @@ const projects = [
     cover: wattxCover,
     isRepo: true,
     repoUrl: "https://github.com/ayush-that/WattX",
-    deployedURL: "https://watt-x.vercel.app/",
   },
 
   {
@@ -168,12 +163,11 @@ const projects = [
     Icon: ChainGpt,
     title: `Koober`,
     description:
-      "Your personal financial adviosr powered by AI. Delivers advice tailored to your unique income, budget, and expenses.",
+      "Your personal financial advisor powered by AI. Delivers advice tailored to your unique income, budget, and expenses.",
     stacks: ["Next.js", "PostgreSQL", "Tailwind CSS", "TypeScript", "Gemini"],
     cover: kooberCover,
     isRepo: true,
     repoUrl: "https://github.com/ayush-that/Live-The-Code-3.0",
-    deployedURL: "https://koober.vercel.app/",
   },
 
   {
@@ -186,7 +180,6 @@ const projects = [
     cover: webstCover,
     isRepo: true,
     repoUrl: "https://github.com/ayush-that/msc-project",
-    deployedURL: "https://mscproject-drab.vercel.app/",
   },
 
   {
@@ -236,7 +229,6 @@ const projects = [
     cover: typingCover,
     isRepo: true,
     repoUrl: "https://github.com/ayush-that/100xTyping",
-    deployedURL: "https://100xtyping.ayush.top/",
   },
 
   {
