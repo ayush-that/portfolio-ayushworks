@@ -33,6 +33,11 @@ export default defineConfig({
           },
           {
             type: "string",
+            name: "seoTitle",
+            label: "Search title (max 60 characters)",
+          },
+          {
+            type: "string",
             name: "description",
             label: "Description",
             ui: { component: "textarea" },

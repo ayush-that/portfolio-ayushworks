@@ -8,8 +8,15 @@ interface PostMetaProps {
   date: string;
   metadata: Post["metadata"];
   isDetailPage?: boolean;
+  heading?: "h2" | "h3";
 }
-const PostMetadata: React.FC<PostMetaProps> = ({ title, date, metadata, isDetailPage }) => {
+const PostMetadata: React.FC<PostMetaProps> = ({
+  title,
+  date,
+  metadata,
+  isDetailPage,
+  heading: Heading = "h3",
+}) => {
   return (
     <hgroup className={cn("space-y-2 p-0", { "p-0": isDetailPage })}>
       {isDetailPage ? (
@@ -17,7 +24,7 @@ const PostMetadata: React.FC<PostMetaProps> = ({ title, date, metadata, isDetail
           {title}
         </h1>
       ) : (
-        <h3 className="font-serif text-xl font-medium group-hover:text-ring">{title}</h3>
+        <Heading className="font-serif text-xl font-medium group-hover:text-ring">{title}</Heading>
       )}
 
       <div

@@ -33,7 +33,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: BasePath("/projects"),
-      lastModified: latestPost,
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -45,7 +44,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     ...["/about", "/contact", "/privacy", "/developers"].map((path) => ({
       url: BasePath(path),
-      lastModified: latestPost,
       changeFrequency: "yearly" as const,
       priority: 0.5,
     })),

@@ -25,4 +25,20 @@ export function sortPosts(posts: Array<Post>) {
   });
 }
 
+// Client components get only these fields, so post bodies stay out of their payload.
+export type PostSummary = Pick<
+  Post,
+  "slug" | "slugAsParams" | "title" | "description" | "cover" | "date" | "metadata"
+>;
+
+export const toPostSummary = ({
+  slug,
+  slugAsParams,
+  title,
+  description,
+  cover,
+  date,
+  metadata,
+}: Post): PostSummary => ({ slug, slugAsParams, title, description, cover, date, metadata });
+
 export const BasePath = (path: string) => `https://${config.domainName}${path}`;

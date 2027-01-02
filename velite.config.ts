@@ -16,6 +16,7 @@ const posts = defineCollection({
   schema: s
     .object({
       title: s.string().max(99),
+      seoTitle: s.string().max(60).optional(),
       slug: s.path(),
       description: s.string().max(999),
       cover: s.string(),

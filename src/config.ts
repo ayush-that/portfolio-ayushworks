@@ -4,7 +4,7 @@ export const config = {
   appName: "$whoami",
   brandName: "AyushWorks",
   authorName: "Ayush Singh",
-  appTitle: "Ayush Singh · Software Engineer",
+  appTitle: "Ayush Singh (shydev) · Software Engineer",
   appDesignation: "Software Engineer",
   appDescription:
     "Ayush Singh (shydev) is a full-stack and AI engineer in India, open to full-time and freelance work. Projects, open source, and writing on self-hosting and AI tools.",

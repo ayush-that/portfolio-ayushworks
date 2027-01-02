@@ -1,12 +1,12 @@
 "use client";
 
-import { Post } from "#site/content";
 import { PostList } from "~/components/post";
 import SearchInput from "~/components/search-input";
 import { useMemo, useState } from "react";
+import type { PostSummary } from "~/lib/utils";
 
 interface BlogPageClientProps {
-  posts: Post[];
+  posts: PostSummary[];
 }
 
 export default function BlogPageClient({ posts }: BlogPageClientProps) {

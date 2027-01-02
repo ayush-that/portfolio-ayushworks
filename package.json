@@ -7,6 +7,7 @@
     "build:content": "velite --clean",
     "dev:next": "next dev",
     "build:next": "next build && find out -name '*.map' -delete",
+    "build:slash": "bun scripts/trailing-slash-pages.ts",
     "dev:app": "run-p dev:next dev:content",
     "dev": "bun run dev:app",
     "dev:cms": "tinacms dev -c \"bun run dev:app\"",

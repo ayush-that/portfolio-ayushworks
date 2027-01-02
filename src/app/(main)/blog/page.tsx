@@ -1,6 +1,7 @@
 import { posts } from "#site/content";
 import config from "~/config";
 import { getSEOTags, JsonLd } from "~/lib/seo";
+import { sortPosts, toPostSummary } from "~/lib/utils";
 import BlogPageClient from "./blog-page-client";
 
 export const metadata: ReturnType<typeof getSEOTags> = getSEOTags({
@@ -22,9 +23,7 @@ export const metadata: ReturnType<typeof getSEOTags> = getSEOTags({
 });
 
 const BlogPage = () => {
-  const sortedPosts = [...posts].sort(
-    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
-  );
+  const sortedPosts = sortPosts(posts.filter((post) => post.published));
 
   return (
     <>
@@ -38,19 +37,17 @@ const BlogPage = () => {
           name: `Blog · ${config.authorName}`,
           inLanguage: "en",
           author: { "@type": "Person", "@id": `https://${config.domainName}/#person` },
-          blogPost: sortedPosts
-            .filter((post) => post.published)
-            .map((post) => ({
-              "@type": "BlogPosting",
-              "@id": `https://${config.domainName}/blog/${post.slugAsParams}#article`,
-              url: `https://${config.domainName}/blog/${post.slugAsParams}`,
-              headline: post.title,
-              description: post.description,
-              datePublished: post.date,
-            })),
+          blogPost: sortedPosts.map((post) => ({
+            "@type": "BlogPosting",
+            "@id": `https://${config.domainName}/blog/${post.slugAsParams}#article`,
+            url: `https://${config.domainName}/blog/${post.slugAsParams}`,
+            headline: post.title,
+            description: post.description,
+            datePublished: post.date,
+          })),
         }}
       />
-      <BlogPageClient posts={sortedPosts} />
+      <BlogPageClient posts={sortedPosts.map(toPostSummary)} />
     </>
   );
 };
