@@ -18,8 +18,6 @@ export interface ConfigProps {
   social: {
     github: string;
     linkedin: string;
-    instagram: string;
-    discord: string;
     email: string;
     youtube: string;
     twitter: string;

@@ -143,7 +143,6 @@ const projects = [
       "Dark-themed modern animated agency landing page with integrated content management system.",
     stacks: ["Next.js", "GSAP", "Framer", "Tailwind CSS", "Sanity.io"],
     isRepo: false,
-    deployedURL: "https://cryptoniclabs.com/",
   },
 
   {
