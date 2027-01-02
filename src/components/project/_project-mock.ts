@@ -31,7 +31,7 @@ const projects = [
     title: `Sub-Agents Directory`,
     description:
       "Curated collection of Claude Code sub-agent prompts and MCP servers. Discover sub-agents, prompts and more.",
-    deployedURL: "https://www.sub-agents.directory/",
+    deployedURL: "https://ayush-that.github.io/sub-agents.directory/",
     cover: subagentsCover,
     stacks: ["Next.js", "Tailwind CSS"],
     isRepo: true,
