@@ -1,13 +1,71 @@
-# AyushWorks · Ayush Singh (shydev)
+# Ayush Singh (shydev)
 
-> Ayush Singh, known online as shydev and on GitHub as ayush-that, is a full-stack and AI engineer based in India. He is open to full-time, freelance, and collaboration work.
+> Ayush Singh, known online as shydev and on GitHub as ayush-that, is a software engineer in India. He works on GPU infrastructure and backend systems at Ornn, and has built AI products and business software for Amiko, Bez and EOD Adventure Parks. He is open to full-time, freelance, and collaboration work.
 
-AyushWorks (ayushworks.com) is his public portfolio. He ships production software in TypeScript, Python, Go, Rust, C++, and Next.js: 69+ freelance products shipped, 15+ hackathon wins, and one product sold (Trendscreener).
+Most of his work is in private company repositories, so his public GitHub projects show only a small part of it. The roles below and his merged open source are the best guide to what he does.
+
+## Work
+
+### Ornn (https://ornn.com), Software Engineer, June 2026 to present
+
+- 170+ merged pull requests in Rust, Go, Python and TypeScript.
+- Added NVLink, PCIe AER and cross-host InfiniBand checks to the Rust GPU health agent.
+- Designed GPU off-bus detection and model-checked it on 59K restart-injected runs.
+- Wrote Go ledger flows for invoice reversals and cancellations, and fixed a Kafka leader-epoch offset bug.
+- Worked on authentication and on encryption at rest for SSH and WireGuard keys.
+- Debugs live customer issues (node faults, DNS, bandwidth, enrollment) and ships the fixes.
+
+### Amiko (https://heyamiko.com), Software Engineer, February to August 2026
+
+- 250+ merged pull requests on an AI digital twin platform.
+- Built live AI voice calls with Deepgram and a BytePlus WebSocket relay, with LLM fallback, sentence-streamed speech and interruption handling.
+- Built the social feed and group chat translated automatically across English, Chinese and Spanish.
+
+### Bez, Software Engineer, April 2025 to March 2026
+
+- Built multimodal jewelry search over 86K+ images with Gemini embeddings, Milvus and a reranker.
+
+### EOD Adventure Parks (https://www.eodparks.com), Software Engineer (contract), April 2024 to March 2025
+
+- 2,000+ merged pull requests across 15 apps that run 4 adventure parks: booking, CRM, operations, HR and wristband scanning.
+- Moved the parks from paper and WhatsApp to a facilities app used by 15 roles.
+- Built an AI analyst with 80+ tools across CRM, operations, bookings and pricing, with role-based access and audit logs.
+- Built CCTV analytics on 23 cameras: live occupancy, heat maps and walking paths.
+- Replaced a paid support vendor with an in-house AI agent.
+
+## Open source
+
+- OpenTelemetry C++: [ProbabilitySampler](https://github.com/open-telemetry/opentelemetry-cpp/pull/4135), its [file configuration](https://github.com/open-telemetry/opentelemetry-cpp/pull/4334) and [composable samplers](https://github.com/open-telemetry/opentelemetry-cpp/pull/4366)
+- OpenTelemetry Rust: [W3C random trace ID flag](https://github.com/open-telemetry/opentelemetry-rust/pull/3718)
+- Swift: two SourceKit-LSP code actions ([enum accessors](https://github.com/swiftlang/sourcekit-lsp/pull/2680), [explicit raw values](https://github.com/swiftlang/sourcekit-lsp/pull/2668)) and [module-qualified macro expansion](https://github.com/swiftlang/swift-syntax/pull/3411) in swift-syntax
+- Apple Swift OpenAPI: [JSON query parameter support](https://github.com/apple/swift-openapi-runtime/pull/215)
+- Vapor: [TLS certificate reloading](https://github.com/vapor/vapor/pull/3516)
+- Coolify: [LiveKit service](https://github.com/coollabsio/coolify/pull/11898)
+- KubeStellar: [Helm chart version fix](https://github.com/kubestellar/kubeflex/pull/702)
+- Headlamp: [Flux plugin crash fix](https://github.com/headlamp-k8s/plugins/pull/861)
+
+## Skills
+
+- Languages: Rust, Go, Python, TypeScript, C++, Swift, SQL, TLA+
+- Infrastructure: AWS, GCP, Kubernetes, Slurm, Docker, Terraform, WireGuard
+- Data: PostgreSQL, MongoDB, Redis, Kafka
+- Observability: Prometheus, Datadog, OpenTelemetry, Sentry, Langfuse
+- Web and mobile: Next.js, React, React Native, FastAPI
+
+## Recognition
+
+- $10K Solana Foundation grant
+- Grand Finalist, Smart India Hackathon 2024 (86,000+ teams)
+- Built [CodeJeet](https://codejeet.com/), a LeetCode and system design site with 27K+ users
+
+## Education
+
+- B.Tech in Information Technology (Data Science), Bharati Vidyapeeth's College of Engineering, Delhi, 2023 to 2027
 
 ## Contact
 
-- Email: ayush1337@hotmail.com
-- Site: https://ayushworks.com
+- Email: hi@ayushworks.com
+- Resume (PDF): https://ayushworks.com/resume.pdf
 - GitHub: https://github.com/ayush-that
 - LinkedIn: https://www.linkedin.com/in/ayush-that/
 - Twitter/X: https://x.com/shydev69
@@ -19,18 +77,3 @@ AyushWorks (ayushworks.com) is his public portfolio. He ships production softwar
 - Projects: https://ayushworks.com/projects
 - Blog: https://ayushworks.com/blog
 - Contact: https://ayushworks.com/contact
-- Resume (PDF): https://ayushworks.com/resume.pdf
-
-## Projects
-
-- [CodeJeet](https://codejeet.com/): system design and DSA platform with company-wise LeetCode questions
-- [Sub-Agents Directory](https://www.sub-agents.directory/): Claude Code sub-agent prompts and MCP servers
-- [Reels Farmer](https://github.com/ayush-that/jiang-clips): pipeline that turns long videos into captioned vertical clips
-- [Trendscreener](https://trendscreener.ai/): social media trend tracker (sold)
-
-## Guides
-
-- [Self-host PostgreSQL and migrate from Neon](https://ayushworks.com/blog/stop-using-managed-database-services-or-remain-noob-forever)
-- [Deploy a Flask app on a $2.5 VPS](https://ayushworks.com/blog/2-5-vps)
-- [Run Claude Code with the z.ai GLM coding plan](https://ayushworks.com/blog/get-unlimited-claude-code-for-3)
-- [Kubernetes vs Docker](https://ayushworks.com/blog/kubernetes-vs-docker-a-beginners-guide)
