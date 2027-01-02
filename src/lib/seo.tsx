@@ -123,7 +123,6 @@ export const renderSchemaTags = () => (
             config.social.linkedin,
             config.social.twitter,
             config.social.youtube,
-            config.social.instagram,
           ],
         },
         {
@@ -157,7 +156,6 @@ export const renderSchemaTags = () => (
             config.social.linkedin,
             config.social.twitter,
             config.social.youtube,
-            config.social.instagram,
           ],
         },
       ],

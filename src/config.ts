@@ -27,8 +27,6 @@ export const config = {
   social: {
     github: "https://github.com/ayush-that",
     linkedin: "https://www.linkedin.com/in/ayush-that/",
-    instagram: "https://www.instagram.com/fitlesshot/",
-    discord: "https://discordapp.com/users/shydev69",
     email: "hi@ayushworks.com",
     youtube: "https://www.youtube.com/@shydev69",
     twitter: "https://x.com/shydev69",
