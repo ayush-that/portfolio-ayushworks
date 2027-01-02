@@ -37,7 +37,7 @@ const work = [
     text: "system design and DSA platform with company-wise LeetCode questions. 500+ GitHub stars.",
   },
   {
-    href: "https://www.sub-agents.directory/",
+    href: "https://ayush-that.github.io/sub-agents.directory/",
     label: "Sub-Agents Directory",
     text: "Claude Code sub-agent prompts and MCP servers, open source.",
   },
