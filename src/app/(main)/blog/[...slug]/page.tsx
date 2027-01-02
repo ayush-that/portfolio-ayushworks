@@ -2,10 +2,9 @@ import { posts } from "#site/content";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { MDXContent } from "~/components/mdx";
-import { JsonSchemaLD, PostList, PostMetadata, TableOfContent } from "~/components/post";
+import { JsonSchemaLD, PostMetadata, TableOfContent } from "~/components/post";
 import { getSEOTags } from "~/lib/seo";
-import { typo } from "~/components/ui/typograpghy";
-import { cn, sortPosts } from "~/lib/utils";
+import { cn } from "~/lib/utils";
 import config from "~/config";
 import "~/styles/mdx.css";
 
@@ -69,11 +68,6 @@ export default async function BlogDetail({ params }: BlogPostParams) {
   const resolvedParams = await params;
   const post = await getPostFromParams(resolvedParams);
 
-  // The next three older posts, wrapping to the newest, so every post gets linked.
-  const published = sortPosts(posts.filter((p) => p.published));
-  const index = published.indexOf(post);
-  const morePosts = [1, 2, 3].map((step) => published[(index + step) % published.length]);
-
   return (
     <>
       <JsonSchemaLD post={post} />
@@ -100,11 +94,6 @@ export default async function BlogDetail({ params }: BlogPostParams) {
           <MDXContent code={post.body} />
         </main>
       </article>
-
-      <aside className="pt-6">
-        <h2 className={typo({ variant: "h2" })}>More posts</h2>
-        <PostList posts={morePosts} layout="single" eager={false} />
-      </aside>
     </>
   );
 }
