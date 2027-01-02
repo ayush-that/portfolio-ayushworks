@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: BlogPostParams) {
   const post = await getPostFromParams(resolvedParams);
 
   const url = `/blog/${post.slugAsParams}`;
-  const title = post.seoTitle ?? post.title;
+  const title = post.seoTitle || post.title;
   // Most covers are AVIF, which link previews often cannot show, so serve a 1200x630 JPEG.
   const cover = `https://${config.domainName}/cdn-cgi/image/width=1200,height=630,fit=cover,format=jpeg/${post.cover}`;
 
@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: BlogPostParams) {
     ogImage: cover,
     extraTags: {
       openGraph: {
-        title: post.title,
+        title,
         description: post.description,
         url: `https://${config.domainName}${url}`,
         siteName: config.appTitle,
