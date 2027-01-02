@@ -1,4 +1,4 @@
-import { Post } from "#site/content";
+import { PostSummary } from "~/lib/utils";
 import React from "react";
 
 import Image from "next/image";
@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Card } from "~/components/ui/card";
 import PostMetadata from "./post-metadata";
 
-interface PostItemProps extends Post {
+interface PostItemProps extends PostSummary {
   layout?: "vertical" | "horizontal";
   eager?: boolean;
 }
@@ -76,7 +76,7 @@ const PostItem: React.FC<PostItemProps> = ({
               />
             </div>
           </div>
-          <PostMetadata title={title} metadata={metadata} date={date} />
+          <PostMetadata title={title} metadata={metadata} date={date} heading="h2" />
         </Link>
 
         <p className={"mb-2 mt-1 line-clamp-2 font-sans text-sm text-muted-foreground"}>

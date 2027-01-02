@@ -1,12 +1,11 @@
-import { Post } from "#site/content";
 import React from "react";
 import ContentNotFound from "../ui/content-not-found";
 import { typo } from "../ui/typograpghy";
 import PostItem from "./post-item";
-import { cn } from "~/lib/utils";
+import { cn, type PostSummary } from "~/lib/utils";
 
 type PostListProps = {
-  posts: Post[];
+  posts: PostSummary[];
   showRss?: boolean;
   intro?: string;
   layout?: "single" | "grid";

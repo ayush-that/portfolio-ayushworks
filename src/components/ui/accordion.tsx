@@ -20,18 +20,20 @@ const AccordionTrigger = React.forwardRef<
   React.ElementRef<typeof AccordionPrimitive.Trigger>,
   React.ComponentPropsWithoutRef<typeof AccordionPrimitive.Trigger>
 >(({ className, children, ...props }, ref) => (
-  <AccordionPrimitive.Header className="flex">
-    <AccordionPrimitive.Trigger
-      ref={ref}
-      className={cn(
-        "flex flex-1 items-center gap-2 py-4 font-medium [&[data-state=open]>svg]:rotate-180",
-        className,
-      )}
-      {...props}
-    >
-      <FaCircleChevronDown className="h-4 w-4 shrink-0" />
-      {children}
-    </AccordionPrimitive.Trigger>
+  <AccordionPrimitive.Header asChild>
+    <div className="flex">
+      <AccordionPrimitive.Trigger
+        ref={ref}
+        className={cn(
+          "flex flex-1 items-center gap-2 py-4 font-medium [&[data-state=open]>svg]:rotate-180",
+          className,
+        )}
+        {...props}
+      >
+        <FaCircleChevronDown className="h-4 w-4 shrink-0" />
+        {children}
+      </AccordionPrimitive.Trigger>
+    </div>
   </AccordionPrimitive.Header>
 ));
 AccordionTrigger.displayName = AccordionPrimitive.Trigger.displayName;

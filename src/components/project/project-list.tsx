@@ -24,7 +24,12 @@ const ProjectList = ({
         {projects.length > 0 ? (
           <ol className="grid gap-8 md:grid-cols-2" role="list">
             {projects.map((project, index) => (
-              <ProjectItem key={project.id} {...project} eager={eager && index < 2} />
+              <ProjectItem
+                key={project.id}
+                {...project}
+                eager={eager && index < 2}
+                heading={metadata ? "h3" : "h2"}
+              />
             ))}
           </ol>
         ) : (
