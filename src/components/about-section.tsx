@@ -1,9 +1,10 @@
 import Image from "next/image";
 import config from "~/config";
-import { cn } from "~/lib/utils";
+import { bioParagraphs } from "~/lib/site-copy";
+import LinkedText from "./linked-text";
+import { PageCopy, pageGridClass } from "./page-copy";
 import { typo } from "./ui/typograpghy";
 
-// ?v= busts the Cloudflare edge cache + next/image cache when the image is re-uploaded.
 const codingImage = `${config.cdnUrl}/site/coding.webp?v=2`;
 
 function getAge() {
@@ -17,37 +18,15 @@ function getAge() {
 
 const AboutSection = () => {
   return (
-    <section className="grid gap-8 sm:gap-4 md:grid-cols-3" aria-label="About">
-      <div className="order-2 space-y-3 sm:order-1 md:col-span-2">
-        <h1 className="font-serif text-2xl font-semibold tracking-tight sm:text-3xl">{`Shydev, ${getAge()}`}</h1>
-
-        <p className={typo({ variant: "paragraph", font: "sans" })}>
-          Result-oriented Engineer who ships fast. I turn ideas into polished products and obsess
-          over the details that make software feel right.
-        </p>
-
-        <p className={typo({ variant: "paragraph", font: "sans" })}>
-          I’ve worked on AI, inference, full-stack web and mobile apps at scale with
-          TypeScript, Python, Go, Rust, C++, or whatever gets the job done.
-        </p>
-
-        <p className={typo({ variant: "paragraph", font: "sans" })}>
-          When I’m not shipping, I’m either exploring niche topics (that normies don’t care about),
-          running, sleeping, or eating (no b*tches).
-        </p>
-
-        <p className={cn(typo({ variant: "paragraph", font: "sans" }), "sm:mt-4!")}>
-          <span className="text-white">Open to Work</span>: Full-Time, Freelance, or Collabs.{" "}
-          <a
-            href="https://cal.com/shydev"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="el-focus-styles text-ring underline"
-          >
-            Let’s talk.
-          </a>
-        </p>
-      </div>
+    <section className={pageGridClass} aria-label="About">
+      <PageCopy className="order-2 sm:order-1">
+        <h1 className={typo({ variant: "h1" })}>{`Shydev, ${getAge()}`}</h1>
+        {bioParagraphs.map((paragraph) => (
+          <p key={paragraph.slice(0, 40)} className={typo({ variant: "paragraph", font: "sans" })}>
+            <LinkedText text={paragraph} />
+          </p>
+        ))}
+      </PageCopy>
 
       <div className="relative order-1 block aspect-square sm:order-2 sm:hidden md:block md:self-center">
         <Image

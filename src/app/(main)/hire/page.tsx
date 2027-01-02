@@ -2,6 +2,7 @@ import config from "~/config";
 import { getSEOTags, JsonLd } from "~/lib/seo";
 import { typo } from "~/components/ui/typograpghy";
 import { CustomLink } from "~/components/mdx";
+import { PageCopy, pageGridClass } from "~/components/page-copy";
 
 const SITE_URL = `https://${config.domainName}`;
 const title = "Hire a freelance full-stack and AI engineer in India";
@@ -84,7 +85,7 @@ const faqs = [
   {
     question: "How much does it cost?",
     answer:
-      "I don't publish a fixed rate. Email what you're building, the timeline and your budget, and I'll reply, usually within a day.",
+      "MVPs start at $2,000. For a quote, email what you're building, the timeline and your budget, and I'll reply, usually within a day.",
   },
   {
     question: "Do you work with teams outside India?",
@@ -126,6 +127,14 @@ const HirePage = () => (
             serviceType: "Full-stack and AI engineering",
             areaServed: "Worldwide",
             provider: { "@id": `${SITE_URL}/#person` },
+            offers: {
+              "@type": "Offer",
+              priceSpecification: {
+                "@type": "PriceSpecification",
+                minPrice: 2000,
+                priceCurrency: "USD",
+              },
+            },
           },
           {
             "@type": "FAQPage",
@@ -139,44 +148,46 @@ const HirePage = () => (
         ],
       }}
     />
-    <main id="main-content" className="mt-8! max-w-3xl space-y-4">
-      <h1 className="font-serif text-2xl font-semibold tracking-tight sm:text-3xl">{title}</h1>
-      <p className={paragraph}>
-        {`I’m ${config.authorName} (shydev), a freelance full-stack and AI engineer based in India, working remotely with startups and founders worldwide. I take products from idea to production on my own: 69+ freelance products shipped, 15+ hackathon wins and one product sold.`}
-      </p>
-      <p className={paragraph}>
-        {"To start, "}
-        <CustomLink href={`mailto:${config.social.email}`}>email me</CustomLink>
-        {" or "}
-        <CustomLink href="https://cal.com/shydev">book a call</CustomLink>
-        {". The full work history is in my "}
-        <CustomLink href="https://ayushworks.com/resume.pdf">resume</CustomLink>.
-      </p>
+    <main id="main-content" className={`mt-8! ${pageGridClass}`}>
+      <PageCopy>
+        <h1 className={typo({ variant: "h1" })}>{title}</h1>
+        <p className={paragraph}>
+          {`I’m ${config.authorName} (shydev), a freelance full-stack and AI engineer based in India, working remotely with startups and founders worldwide. I take products from idea to production on my own: 69+ freelance products shipped, 15+ hackathon wins and one product sold.`}
+        </p>
+        <p className={paragraph}>
+          {"To start, "}
+          <CustomLink href={`mailto:${config.social.email}`}>email me</CustomLink>
+          {" or "}
+          <CustomLink href="https://cal.com/shydev">book a call</CustomLink>
+          {". The full work history is in my "}
+          <CustomLink href="https://ayushworks.com/resume.pdf">resume</CustomLink>.
+        </p>
 
-      <h2 className={typo({ variant: "h2" })}>What I build</h2>
-      <ul className={list}>
-        {services.map((service) => (
-          <li key={service}>{service}</li>
+        <h2 className={typo({ variant: "h2" })}>What I build</h2>
+        <ul className={list}>
+          {services.map((service) => (
+            <li key={service}>{service}</li>
+          ))}
+        </ul>
+
+        <h2 className={typo({ variant: "h2" })}>Shipped work</h2>
+        <LinkList items={work} />
+        <p className={paragraph}>
+          {"See "}
+          <CustomLink href="/projects">all projects</CustomLink>.
+        </p>
+
+        <h2 className={typo({ variant: "h2" })}>Merged open source</h2>
+        <LinkList items={openSource} />
+
+        <h2 className={typo({ variant: "h2" })}>Questions</h2>
+        {faqs.map(({ question, answer }) => (
+          <section key={question} className="space-y-1">
+            <h3 className="font-medium">{question}</h3>
+            <p className={paragraph}>{answer}</p>
+          </section>
         ))}
-      </ul>
-
-      <h2 className={typo({ variant: "h2" })}>Shipped work</h2>
-      <LinkList items={work} />
-      <p className={paragraph}>
-        {"See "}
-        <CustomLink href="/projects">all projects</CustomLink>.
-      </p>
-
-      <h2 className={typo({ variant: "h2" })}>Merged open source</h2>
-      <LinkList items={openSource} />
-
-      <h2 className={typo({ variant: "h2" })}>Questions</h2>
-      {faqs.map(({ question, answer }) => (
-        <section key={question} className="space-y-1">
-          <h3 className="font-medium">{question}</h3>
-          <p className={paragraph}>{answer}</p>
-        </section>
-      ))}
+      </PageCopy>
     </main>
   </>
 );

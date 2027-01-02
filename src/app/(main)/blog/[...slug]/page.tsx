@@ -77,8 +77,8 @@ export default async function BlogDetail({ params }: BlogPostParams) {
   return (
     <>
       <JsonSchemaLD post={post} />
-      <article className="w-full">
-        <div className="mb-6 mt-2 space-y-6">
+      <article className="mt-8! w-full">
+        <div className="mb-6 space-y-6">
           <PostMetadata isDetailPage title={post.title} metadata={post.metadata} date={post.date} />
 
           <TableOfContent toc={post.toc} />
